@@ -19,17 +19,17 @@
 - ☂️ Add an Airdrop {Active}
 - ☂️ Add a PreSale - ICO, IDO, IEO, INO, ITO, IGO ... {Active}
 - ☂️ Add a Press-Release {Active}
-- ☂️ Add a Linkbar {Active}
+- ☂️ Add a LinkBar {Active}
 - 💲 Swap Coin {Active}
 - 🔥 PreSale LZC {Active}
 - 📊 Staking LZC {Active}
-- 🎮 Hippodrome PONY BAR {Active}
-- 👬 Partner programme {Active}
-- ✂️ Advertise on our platform {Active}
+- 🎮 Hippodrome PonyBar {Active}
+- 👬 Partnership {Active}
+- ✂️ Advertise {Active}
 
 - 💠 Gitbook - [DOCS](https://lizacoin.gitbook.io/launchbar/general/launchbar-getting-started-ceo)
 
-- 🌀 Links - Social Networks
+- 🌀 Social Networks
 - 🌐 https://launchbar.pro
 - 1️⃣ https://x.com/CashPay13
 - 2️⃣ https://t.me/fatygroup
