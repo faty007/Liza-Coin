@@ -17,13 +17,13 @@
 - 💫 Coin, AirDrop, PreSale, Linkbar & Press-Release List
 - ☂️ Add a Coin {Active}
 - ☂️ Add an Airdrop {Active}
-- ☂️ Add a Project Sale {Active}
+- ☂️ Add a PreSale - ICO, IDO, IEO, INO, ITO, IGO ... {Active}
 - ☂️ Add a Press-Release {Active}
 - ☂️ Add a Linkbar {Active}
 - 💲 Swap Coin {Active}
-- 🔥 PreSale, ICO, IDO, IEO, INO, ITO, IGO ... {Active}
+- 🔥 PreSale LZC {Active}
 - 📊 Staking LZC {Active}
-- 🎮 Hippodrome PONY {Active}
+- 🎮 Hippodrome PONY BAR {Active}
 - 👬 Partner programme {Active}
 - ✂️ Advertise on our platform {Active}
 
